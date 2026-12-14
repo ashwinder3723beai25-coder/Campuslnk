@@ -9,7 +9,7 @@ const IMAGES = [
   { id: 3, title: "Library", src: url("1521587760476-6c12a4b040da") },
 ];
 
-// Promise: hands back the array after a short delay, like a server would
+// Promise: hands back the array after a short delay and  like a server would
 const fetchImages = () =>
   new Promise((resolve) => setTimeout(() => resolve(IMAGES), 800));
 
